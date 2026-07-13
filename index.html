@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>手串雅集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ 顶部导航 ============ -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="logo" data-view="home">
+                <span class="seal">串</span> 手串雅集
+            </a>
+            <nav class="nav-links">
+                <a data-view="home" class="active">首页</a>
+                <a data-view="types">手串种类</a>
+                <a id="nav-admin" class="nav-admin-link">管理员</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================================
+         视图一：首页
+         ============================================================ -->
+    <div class="view active" id="view-home">
+
+        <!-- 顶部横幅 -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>手串雅集</h2>
+                <p class="subtitle">一珠一世界 · 一串一菩提</p>
+                <p class="desc">
+                    汇聚天然材质，传承东方雅韵。<br>
+                    每一串手珠，皆是岁月沉淀的礼物，<br>
+                    于指尖流转间，感受自然的温度与禅意。
+                </p>
+                <div class="hero-btns">
+                    <a class="btn" data-view="types">浏览种类</a>
+                    <a class="btn btn-outline" data-view="detail" data-type="xingyue">了解详情</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 简介区 -->
+        <section class="intro container">
+            <p class="verse">佩珠在腕 · 静心于胸</p>
+            <div class="divider"></div>
+            <p>
+                手串，源自古老的念珠传统，承载着祈福与修心的寓意。从沉香到菩提，从玛瑙到紫檀，
+                每一种材质都有其独特的纹理与气质。我们精选各地天然珠材，以传统工艺穿结成串，
+                让东方之美在日常生活中延续。无论品鉴、佩戴、收藏，皆可于这一方小珠之中，
+                寻得一份内心的宁静。
+            </p>
+        </section>
+
+        <!-- 精选手串 -->
+        <section class="featured container">
+            <h2 class="section-title">精选手串</h2>
+            <div class="grid grid-3">
+                <div class="card">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=star%20moon%20bodhi%20seed%20beaded%20bracelet%2C%20natural%20texture%2C%20close%20up%20product%20photo%2C%20oriental%20style&image_size=square" alt="星月菩提">
+                    <div class="card-body">
+                        <h3>星月菩提</h3>
+                        <p>众星捧月之相，籽色温润，久盘生辉，为修行者钟爱之选。</p>
+                        <span class="tag">菩提类</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=agarwood%20beaded%20bracelet%2C%20dark%20resinous%20wood%20beads%2C%20traditional%20Chinese%2C%20product%20photography&image_size=square" alt="沉香手串">
+                    <div class="card-body">
+                        <h3>沉香手串</h3>
+                        <p>香韵悠长，色泽深沉，集药用与品鉴于一体，气韵天成。</p>
+                        <span class="tag">木料类</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=red%20agate%20beaded%20bracelet%2C%20glossy%20gemstone%20beads%2C%20traditional%20Chinese%20jewelry&image_size=square" alt="南红玛瑙">
+                    <div class="card-body">
+                        <h3>南红玛瑙</h3>
+                        <p>色如凝脂，温润剔透，自古为祥瑞之物，寓意吉祥。</p>
+                        <span class="tag">玉石类</span>
+                    </div>
+                </div>
+            </div>
+            <div class="more">
+                <a class="btn btn-outline" data-view="types">查看全部种类 →</a>
+            </div>
+        </section>
+
+        <!-- 特色介绍 -->
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">雅集之道</h2>
+                <div class="grid grid-3">
+                    <div class="feature-item">
+                        <div class="icon">材</div>
+                        <h4>天然选材</h4>
+                        <p>甄选各地天然珠材，保留原始纹理与色泽，每一颗皆独一无二。</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon">艺</div>
+                        <h4>传统工艺</h4>
+                        <p>沿袭古法穿结，手工打磨抛光，于细节处见匠心。</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon">意</div>
+                        <h4>禅意生活</h4>
+                        <p>一珠一念，静心凝神，让雅致融入日常的每一刻。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div><!-- /#view-home -->
+
+
+    <!-- ============================================================
+         视图二：手串种类
+         ============================================================ -->
+    <div class="view" id="view-types">
+
+        <div class="page-title">
+            <h1>手串种类</h1>
+            <p>材 · 艺 · 韵 — 各类天然珠材一览</p>
+        </div>
+
+        <!-- 分类筛选（由 filter.js 动态渲染） -->
+        <div class="container">
+            <div class="filter-bar" id="filter-bar">
+                <!-- Filter.renderBar() 动态填充 -->
+            </div>
+        </div>
+
+        <!-- 种类列表（由 filter.js 动态渲染） -->
+        <section class="container types-list">
+            <div id="types-admin-bar"></div>
+            <div class="grid grid-3" id="types-grid">
+                <!-- Filter.render() 动态填充 -->
+            </div>
+        </section>
+
+    </div><!-- /#view-types -->
+
+
+    <!-- ============================================================
+         视图三：详细介绍
+         ============================================================ -->
+    <div class="view" id="view-detail">
+
+        <!-- 面包屑 -->
+        <div class="container">
+            <div class="crumb">
+                <a data-view="home">首页</a>
+                <span class="sep">/</span>
+                <a data-view="types">手串种类</a>
+                <span class="sep">/</span>
+                <span id="crumb-name">详细介绍</span>
+            </div>
+        </div>
+
+        <!-- 详情主体 -->
+        <section class="container">
+            <div id="detail-admin-bar"></div>
+            <div class="detail-main">
+
+                <!-- 商品标题（由脚本填充） -->
+                <div class="detail-head">
+                    <h2 id="d-title">手串名称</h2>
+                    <p class="en-name" id="d-enname"></p>
+                </div>
+
+                <!-- 居中轮播图（由脚本填充） -->
+                <div class="carousel" id="carousel">
+                    <span class="carousel-count"><span id="cur">1</span> / <span id="total">4</span></span>
+                    <button class="carousel-btn prev" aria-label="上一张">‹</button>
+                    <div class="carousel-viewport">
+                        <div class="carousel-track" id="track"></div>
+                    </div>
+                    <button class="carousel-btn next" aria-label="下一张">›</button>
+                    <div class="carousel-dots" id="dots"></div>
+                </div>
+
+                <!-- 信息区（由脚本填充） -->
+                <div class="detail-info">
+                    <div class="price-box">
+                        <span class="now" id="d-price">¥ 0</span>
+                        <span class="old" id="d-oldprice"></span>
+                    </div>
+
+                    <p class="desc" id="d-desc"></p>
+
+                    <table class="spec-table" id="d-spec"></table>
+
+                    <div class="detail-btns">
+                        <a href="#" class="btn">立即咨询</a>
+                        <a class="btn btn-outline" data-view="styles" data-type="xingyue" id="go-styles">查看同种其他样式</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 详细介绍（由脚本填充） -->
+        <section class="container detail-section">
+            <h2 class="section-title">珠材溯源</h2>
+            <div id="d-origin"></div>
+        </section>
+
+        <!-- 养护要点 -->
+        <section class="container detail-section">
+            <h2 class="section-title">盘玩养护</h2>
+            <p>
+                手串讲究“净手盘玩，耐心养珠”。正确的盘玩方式不仅能让珠色更为润泽，
+                也能延长手串的寿命。以下为四点要诀：
+            </p>
+
+            <div class="care-list">
+                <div class="care-item">
+                    <span class="num">一</span><h5>净手盘玩</h5>
+                    <p>盘珠前务必洗净双手并擦干，避免汗液与污渍渗入珠面，造成色斑。</p>
+                </div>
+                <div class="care-item">
+                    <span class="num">二</span><h5>循序渐进</h5>
+                    <p>初期以搓揉为主，每日半小时为宜，待珠面包浆后再增加时长，切忌急功近利。</p>
+                </div>
+                <div class="care-item">
+                    <span class="num">三</span><h5>避水避风</h5>
+                    <p>切勿沾水或处于温差剧烈、风口处，以防珠子开裂或褪色。</p>
+                </div>
+                <div class="care-item">
+                    <span class="num">四</span><h5>静置养神</h5>
+                    <p>盘玩一段时间后应静置数日，使包浆固化，色泽自然回润，更显温润。</p>
+                </div>
+            </div>
+        </section>
+
+    </div><!-- /#view-detail -->
+
+
+    <!-- ============================================================
+         视图四：同种珠子其他样式
+         ============================================================ -->
+    <div class="view" id="view-styles">
+
+        <div class="page-title">
+            <h1>同种珠子其他样式</h1>
+            <p id="styles-subtitle">星月菩提 · 不同形制与配色</p>
+        </div>
+
+        <!-- 当前珠材 -->
+        <div class="current-bead">
+            <div class="container inner">
+                <span class="label" id="styles-label">星月菩提</span>
+                <span class="tip">— 同种珠材，因形制、颜色、配饰不同而呈现各异风韵</span>
+                <a class="back" data-view="detail" data-type="xingyue" id="back-detail">← 返回详细介绍</a>
+            </div>
+        </div>
+
+        <!-- 样式列表（由脚本按珠材动态渲染） -->
+        <section class="container style-list">
+            <div id="styles-admin-bar"></div>
+            <h2 class="section-title">样式一览</h2>
+            <div class="grid grid-3" id="styles-grid">
+                <!-- renderStyles() 动态填充 -->
+            </div>
+        </section>
+
+        <!-- 样式对比（由脚本按珠材动态渲染） -->
+        <section class="container">
+            <h2 class="section-title">样式对比</h2>
+            <div class="compare-section" id="styles-compare">
+                <!-- renderStyles() 动态填充 -->
+            </div>
+        </section>
+
+    </div><!-- /#view-styles -->
+
+
+    <!-- ============ 登录弹窗 ============ -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-box">
+            <h3 class="modal-title">管理员登录</h3>
+            <div class="form-group">
+                <label>用户名</label>
+                <input type="text" id="login-user" placeholder="请输入用户名" autocomplete="off">
+            </div>
+            <div class="form-group">
+                <label>密码</label>
+                <input type="password" id="login-pass" placeholder="请输入密码" autocomplete="off">
+            </div>
+            <p class="login-error" id="login-error"></p>
+            <div class="modal-actions">
+                <button class="btn" id="login-submit">登录</button>
+                <button class="btn btn-outline" id="login-cancel">取消</button>
+            </div>
+            <p class="login-hint">默认账号：admin / admin123</p>
+        </div>
+    </div>
+
+
+    <!-- ============ 手串编辑弹窗 ============ -->
+    <div class="modal-overlay" id="bracelet-modal">
+        <div class="modal-box modal-large">
+            <h3 class="modal-title" id="bracelet-modal-title">编辑手串</h3>
+            <div class="admin-edit-form" id="bracelet-form">
+                <!-- Admin 模块动态填充表单字段 -->
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ============ 页脚 ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <h3 class="footer-heading" id="footer-heading">雅集在此 · 欢迎垂询</h3>
+                <p class="footer-sub" id="footer-sub">结缘 · 答疑 · 定制</p>
+            </div>
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>快捷导航</h4>
+                    <ul>
+                        <li><a data-view="home">首页</a></li>
+                        <li><a data-view="types">手串种类</a></li>
+                        <li><a data-view="detail" data-type="xingyue">详细介绍</a></li>
+                        <li><a data-view="styles" data-type="xingyue">同种珠子其他样式</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>门店地址</h4>
+                    <p id="footer-address">某市某区文化街 88 号<br>手串雅集 · 文玩工作室</p>
+                </div>
+                <div class="footer-col">
+                    <h4>联系方式</h4>
+                    <p id="footer-contact">电话：138-0000-0000<br>010-8888-8888<br>邮箱：info@shouchuan.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>微信 / 营业</h4>
+                    <p id="footer-wechat">微信：shouchuan-yaji<br>营业：09:00 - 21:00<br>周一至周日</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom" id="footer-copyright">
+            © 2026 手串雅集 · 仅供参考学习使用
+        </div>
+    </footer>
+
+
+    <!-- ============ 外部脚本引用（按依赖顺序加载） ============ -->
+    <script src="js/data.js?v=2"></script>
+    <script src="js/carousel.js?v=2"></script>
+    <script src="js/detail.js?v=2"></script>
+    <script src="js/styles.js?v=2"></script>
+    <script src="js/filter.js?v=2"></script>
+    <script src="js/admin.js?v=2"></script>
+    <script src="js/app.js?v=2"></script>
+
+</body>
+</html>

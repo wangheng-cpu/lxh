@@ -1,0 +1,1034 @@
+{
+  "_categories": [
+    "菩提类",
+    "木料类",
+    "玉石类",
+    "水晶类"
+  ],
+  "_footer": {
+    "heading": "雅集在此 · 欢迎垂询",
+    "sub": "结缘 · 答疑 · 定制",
+    "address": "某市某区文化街 88 号<br>手串雅集 · 文玩工作室",
+    "contact": "电话：138-0000-0000<br>010-8888-8888<br>邮箱：info@shouchuan.com",
+    "wechat": "微信：shouchuan-yaji<br>营业：09:00 - 21:00<br>周一至周日",
+    "copyright": "© 2026 手串雅集 · 仅供参考学习使用"
+  },
+  "xingyue": {
+    "name": "星月菩提",
+    "category": "菩提类",
+    "enName": "Star-Moon Bodhi · 菩提科 · 黄藤种子",
+    "price": "288",
+    "oldPrice": "398",
+    "shortDesc": "众星捧月之相，籽色温润，久盘生辉。为修行与佩戴兼备之选。",
+    "desc": "星月菩提是经久不衰的经典珠材，每颗籽上分布着如众星捧月般的黑色小点，中央有一凹陷如月，故名“星月”。色由籽黄盘玩至红润，包浆后呈现玻璃光泽，是修行者与文玩爱好者钟爱之选。",
+    "base": "star moon bodhi seed beaded bracelet",
+    "specs": [
+      [
+        "材　质",
+        "天然黄藤籽"
+      ],
+      [
+        "规　格",
+        "8mm × 108 颗 / 10mm × 108 颗"
+      ],
+      [
+        "产　地",
+        "海南 · 印度尼西亚"
+      ],
+      [
+        "等　级",
+        "精选 AAAAA 元宝籽"
+      ],
+      [
+        "工　艺",
+        "手工穿结 · 顺白干磨"
+      ]
+    ],
+    "origin": "<p>星月菩提源自黄藤植物的种子，多产于海南、印度尼西亚等热带地区。其籽形圆润，表面密布黑色细点如繁星，中央有一凹坑形似弯月，故得“星月”之名。古人以之串成念珠，用以记数修行，寓意“众星捧月，万法归一”。</p><p>一条上品的星月菩提，需经过选籽、脱脂、打孔、穿结等多道工序，每颗珠子均要求星眼分布均匀、月眼居中、色白顺直。盘玩数月后，色泽由顺白渐转为奶黄、微红，包浆后通体温润，光泽如玉。</p><div class=\"highlight\">“一星一月一世界，一珠一念一菩提。” — 星月菩提之美，在于岁月的沉淀与心境的映照。</div>",
+    "styles": [
+      {
+        "badge": "热销",
+        "badgeClass": "hot",
+        "color": "顺白",
+        "crowd": "初学者",
+        "desc": "色白顺直，星眼细密均匀，入门首选，盘玩后呈奶黄色泽。",
+        "diff": "★★",
+        "grade": "AAAAA",
+        "imgPrompt": "white cream star moon bodhi bracelet, shunbai natural seed beads, oriental product photo",
+        "name": "顺白 · 元宝籽",
+        "price": "288",
+        "spec": "8mm × 108颗"
+      },
+      {
+        "badge": "陈籽",
+        "badgeClass": "",
+        "color": "鸡油黄",
+        "crowd": "资深玩家",
+        "desc": "陈放老籽，色泽温润如鸡油，包浆迅速，适合资深玩家。",
+        "diff": "★★★",
+        "grade": "AAAAA",
+        "imgPrompt": "aged yellow star moon bodhi bracelet, vintage seed beads, warm tone, oriental",
+        "name": "陈籽 · 鸡油黄",
+        "price": "460",
+        "spec": "9mm × 108颗"
+      },
+      {
+        "badge": "阴皮",
+        "badgeClass": "",
+        "color": "翠绿",
+        "crowd": "个性爱好者",
+        "desc": "籽带天然翠色，色韵独特，盘玩后绿意渐沉，别具一格。",
+        "diff": "★★★",
+        "grade": "AAAA",
+        "imgPrompt": "green tinted star moon bodhi bracelet, natural seed beads, oriental mala",
+        "name": "阴皮 · 翠韵",
+        "price": "520",
+        "spec": "8mm × 108颗"
+      },
+      {
+        "badge": "推荐",
+        "badgeClass": "hot",
+        "color": "透润",
+        "crowd": "收藏者",
+        "desc": "久盘玉化之品，通体透润，光泽如玻璃，收藏级佳品。",
+        "diff": "★★★★",
+        "grade": "收藏级",
+        "imgPrompt": "jade like translucent star moon bodhi bracelet, polished seed beads, glassy texture",
+        "name": "玉化 · 玻璃光",
+        "price": "1280",
+        "spec": "10mm × 108颗"
+      },
+      {
+        "badge": "",
+        "badgeClass": "",
+        "color": "顺白",
+        "crowd": "日常佩戴",
+        "desc": "简于繁中取，单圈佩戴适合日常，简约而不失雅致。",
+        "diff": "★",
+        "grade": "AAAA",
+        "imgPrompt": "single loop star moon bodhi bracelet, wrist wear, simple beads, oriental style",
+        "name": "单圈 · 腕串",
+        "price": "168",
+        "spec": "12mm × 14颗"
+      },
+      {
+        "badge": "配饰",
+        "badgeClass": "",
+        "color": "顺白",
+        "crowd": "送礼佳选",
+        "desc": "辅以玛瑙、蜜蜡隔珠与流苏，层次分明，华而不喧。",
+        "diff": "★★",
+        "grade": "AAAAA",
+        "imgPrompt": "star moon bodhi bracelet with accessories, tassel and beads, Chinese mala with ornaments",
+        "name": "配饰 · 隔珠款",
+        "price": "680",
+        "spec": "8mm × 108颗"
+      }
+    ]
+  },
+  "jingang": {
+    "name": "金刚菩提",
+    "category": "菩提类",
+    "shortDesc": "纹路刚劲有力，寓意坚毅无畏，盘玩后包浆浑厚，质感十足。",
+    "enName": "Vajra Bodhi · 菩提科 · 圆果杜英种子",
+    "price": "358",
+    "oldPrice": "468",
+    "desc": "金刚菩提纹路刚劲有力，寓意坚毅无畏。盘玩后包浆浑厚，质感十足，是文玩圈中人气极高的把玩之选。",
+    "specs": [
+      [
+        "材　质",
+        "天然圆果杜英籽"
+      ],
+      [
+        "规　格",
+        "20mm × 14 颗 / 22mm × 12 颗"
+      ],
+      [
+        "产　地",
+        "尼泊尔 · 印度"
+      ],
+      [
+        "等　级",
+        "精选五瓣大肉纹"
+      ],
+      [
+        "工　艺",
+        "手工清理 · 自然阴干"
+      ]
+    ],
+    "base": "vajra bodhi seed beaded bracelet rough texture brown",
+    "origin": "<p>金刚菩提产自尼泊尔、印度等地的高山杜英种子，因其纹路雄浑、质地坚硬而得名“金刚”。佛教中象征坚不可摧的智慧，五瓣最为常见，亦有六瓣、七瓣等珍稀品种。</p><p>优质金刚菩提要求瓣线分明、肉纹饱满、桩型矮正。新籽色浅黄，经盘玩后逐渐转为深红玛瑙色，包浆后纹路立体、触感温润，尽显岁月之美。</p><div class=\"highlight\">“金刚无畏，菩提有道。” — 纹路之间，是坚毅与岁月的对话。</div>",
+    "styles": [
+      {
+        "name": "五瓣 · 大肉纹",
+        "desc": "瓣线分明，肉纹饱满凸出，桩型矮正，盘玩后纹路立体感强。",
+        "spec": "20mm × 14颗",
+        "grade": "AAAAA",
+        "price": "358",
+        "badge": "热销",
+        "badgeClass": "hot",
+        "color": "浅黄棕",
+        "crowd": "初学者",
+        "diff": "★★",
+        "imgPrompt": "five petal vajra bodhi bracelet, big flesh texture, Nepal beads, product photo"
+      },
+      {
+        "name": "六瓣 · 矮桩",
+        "desc": "六瓣少见，桩型矮扁，寓意六根清净，适合追求个性的玩家。",
+        "spec": "21mm × 13颗",
+        "grade": "收藏级",
+        "price": "680",
+        "badge": "稀少",
+        "badgeClass": "",
+        "color": "深棕",
+        "crowd": "进阶玩家",
+        "diff": "★★★",
+        "imgPrompt": "six petal vajra bodhi bracelet, short flat shape, rare beads, oriental"
+      },
+      {
+        "name": "七瓣 · 梅花桩",
+        "desc": "七瓣梅花形排列，寓意七星聚财，桩型周正，品相上乘。",
+        "spec": "22mm × 12颗",
+        "grade": "收藏级",
+        "price": "980",
+        "badge": "珍品",
+        "badgeClass": "hot",
+        "color": "红棕",
+        "crowd": "收藏者",
+        "diff": "★★★",
+        "imgPrompt": "seven petal vajra bodhi bracelet, plum blossom shape, rare beads"
+      },
+      {
+        "name": "双瓣 · 麒麟纹",
+        "desc": "双瓣少见，纹路如麒麟背甲，霸气十足，盘玩后包浆浑厚。",
+        "spec": "23mm × 11颗",
+        "grade": "收藏级",
+        "price": "1280",
+        "badge": "稀有",
+        "badgeClass": "",
+        "color": "深褐",
+        "crowd": "资深玩家",
+        "diff": "★★★★",
+        "imgPrompt": "two petal vajra bodhi bracelet, kylin texture, dark brown beads"
+      },
+      {
+        "name": "三瓣 · 飞碟桩",
+        "desc": "桩型极矮如飞碟，三瓣分明，适合把玩与佩戴兼备。",
+        "spec": "20mm × 14颗",
+        "grade": "AAAA",
+        "price": "420",
+        "badge": "",
+        "badgeClass": "",
+        "color": "浅棕",
+        "crowd": "日常佩戴",
+        "diff": "★★",
+        "imgPrompt": "three petal vajra bodhi bracelet, flying saucer shape, short beads"
+      },
+      {
+        "name": "满肉 · 爆肉纹",
+        "desc": "肉纹满爆凸出，触感强烈，盘玩后立体感极强，收藏级佳品。",
+        "spec": "22mm × 12颗",
+        "grade": "AAAAA",
+        "price": "880",
+        "badge": "推荐",
+        "badgeClass": "hot",
+        "color": "深红棕",
+        "crowd": "收藏者",
+        "diff": "★★★",
+        "imgPrompt": "full flesh vajra bodhi bracelet,爆肉 texture, premium beads, oriental"
+      }
+    ]
+  },
+  "chenxiang": {
+    "name": "沉香手串",
+    "category": "木料类",
+    "shortDesc": "香韵悠长，色泽深沉，集药用与品鉴于一体，气韵天成。",
+    "enName": "Agarwood · 瑞香科 · 沉香木",
+    "price": "1680",
+    "oldPrice": "2180",
+    "desc": "沉香手串香韵悠长，色泽深沉，集药用与品鉴于一体。佩戴时幽香隐隐，气韵天成，为高端文玩之选。",
+    "specs": [
+      [
+        "材　质",
+        "天然沉香木"
+      ],
+      [
+        "规　格",
+        "8mm × 108 颗 / 12mm × 18 颗"
+      ],
+      [
+        "产　地",
+        "越南 · 海南 · 印度尼西亚"
+      ],
+      [
+        "等　级",
+        "沉水级 · 芽庄料"
+      ],
+      [
+        "工　艺",
+        "原木车制 · 无拼接"
+      ]
+    ],
+    "base": "agarwood beaded bracelet dark resinous wood beads",
+    "origin": "<p>沉香是瑞香科树木在受伤后经多年结香形成的珍贵木质，被誉为“香中之王”。主产于越南芽庄、海南、印尼达拉干等地，其香韵清雅幽远，层次丰富。</p><p>上品沉香密度极高，入水即沉，油脂线清晰分布。其香味随温度变化而层次分明，凉、甜、花、果香韵交织，既是品香雅物，又有安神定志之效。</p><div class=\"highlight\">“沉香一缕，岁月千年。” — 木中有香，香中藏禅。</div>",
+    "styles": [
+      {
+        "name": "芽庄 · 沉水级",
+        "desc": "越南芽庄产区，沉水级老料，凉韵穿透力强，品香顶级之选。",
+        "spec": "8mm × 108颗",
+        "grade": "沉水级",
+        "price": "1680",
+        "badge": "顶级",
+        "badgeClass": "hot",
+        "color": "深褐黑",
+        "crowd": "品香收藏者",
+        "diff": "★★★★",
+        "imgPrompt": "agarwood bracelet nha trang sinking grade, dark resinous wood beads, premium"
+      },
+      {
+        "name": "海南 · 包头料",
+        "desc": "海南产沉香，包头老料，香韵甘甜温润，国产珍稀之品。",
+        "spec": "10mm × 18颗",
+        "grade": "近沉水",
+        "price": "2680",
+        "badge": "珍稀",
+        "badgeClass": "",
+        "color": "深棕",
+        "crowd": "资深藏家",
+        "diff": "★★★★",
+        "imgPrompt": "hainan agarwood bracelet, dark wood beads, Chinese premium agarwood"
+      },
+      {
+        "name": "达拉干 · 软丝",
+        "desc": "印尼达拉干产区，软丝油脂，奶香醇厚，韵味悠长。",
+        "spec": "8mm × 108颗",
+        "grade": "沉水级",
+        "price": "1880",
+        "badge": "热销",
+        "badgeClass": "hot",
+        "color": "褐黑",
+        "crowd": "品香爱好者",
+        "diff": "★★★",
+        "imgPrompt": "tarakan agarwood bracelet, soft resin, dark beads, Indonesian"
+      },
+      {
+        "name": "文莱 · 沉水",
+        "desc": "文莱产区沉水级，香韵清雅，层次丰富，油脂线美观。",
+        "spec": "10mm × 18颗",
+        "grade": "沉水级",
+        "price": "2280",
+        "badge": "推荐",
+        "badgeClass": "hot",
+        "color": "黑褐",
+        "crowd": "收藏者",
+        "diff": "★★★★",
+        "imgPrompt": "brunei agarwood bracelet, sinking grade, dark resinous beads"
+      },
+      {
+        "name": "马泥涝 · 半沉",
+        "desc": "印尼马泥涝产区，半沉水，香韵偏甜，性价比之选。",
+        "spec": "8mm × 108颗",
+        "grade": "半沉水",
+        "price": "980",
+        "badge": "",
+        "badgeClass": "",
+        "color": "深褐",
+        "crowd": "入门品香",
+        "diff": "★★",
+        "imgPrompt": "manilaow agarwood bracelet, half sinking, brown wood beads"
+      },
+      {
+        "name": "柬埔寨 · 菩萨",
+        "desc": "柬埔寨菩萨产区，香韵花果交织，清雅怡人，适合日常佩戴。",
+        "spec": "10mm × 18颗",
+        "grade": "AAAA",
+        "price": "1280",
+        "badge": "清雅",
+        "badgeClass": "",
+        "color": "棕黄",
+        "crowd": "日常佩戴",
+        "diff": "★★",
+        "imgPrompt": "cambodia bodhisattva agarwood bracelet, light brown beads, elegant"
+      }
+    ]
+  },
+  "zitan": {
+    "name": "小叶紫檀",
+    "category": "木料类",
+    "shortDesc": "木中之王，色泽紫红，质地细密，盘玩后呈玻璃光泽。",
+    "enName": "Red Sandalwood · 豆科 · 紫檀木",
+    "price": "880",
+    "oldPrice": "1180",
+    "desc": "小叶紫檀素有“木中之王”美誉，色泽紫红，质地细密。盘玩后呈玻璃光泽，牛毛纹清晰可见，为宫廷御用之木。",
+    "specs": [
+      [
+        "材　质",
+        "天然小叶紫檀"
+      ],
+      [
+        "规　格",
+        "15mm × 15 颗 / 20mm × 12 颗"
+      ],
+      [
+        "产　地",
+        "印度 · 迈索尔"
+      ],
+      [
+        "等　级",
+        "老料 · 高油高密"
+      ],
+      [
+        "工　艺",
+        "顺纹车制 · 无蜡无胶"
+      ]
+    ],
+    "base": "red sandalwood zitan beaded bracelet dark reddish brown wood",
+    "origin": "<p>小叶紫檀产自印度迈索尔地区，学名檀香紫檀，自古为宫廷御用之木。其生长缓慢，数百年方能成材，木质致密沉重，入水即沉。</p><p>新切面呈橘红色，经氧化逐渐转为深紫红色，表面布满细密牛毛纹。盘玩后形成如琥珀般的玻璃光泽，金星、牛毛纹在光下流转，尽显帝王之木的雍容气度。</p><div class=\"highlight\">“紫气东来，檀韵天成。” — 一木一世纪，一串一乾坤。</div>",
+    "styles": [
+      {
+        "name": "金星 · 牛毛纹",
+        "desc": "金星满布，牛毛纹清晰，盘玩后金光流转，帝王之相。",
+        "spec": "15mm × 15颗",
+        "grade": "AAAAA",
+        "price": "880",
+        "badge": "热销",
+        "badgeClass": "hot",
+        "color": "紫红",
+        "crowd": "进阶玩家",
+        "diff": "★★★",
+        "imgPrompt": "red sandalwood zitan bracelet with gold star, cow hair grain, premium"
+      },
+      {
+        "name": "水波纹 · 琉璃光",
+        "desc": "水波纹如涟漪层叠，盘玩后呈琉璃光泽，灵动雅致。",
+        "spec": "15mm × 15颗",
+        "grade": "AAAAA",
+        "price": "1180",
+        "badge": "推荐",
+        "badgeClass": "hot",
+        "color": "深紫",
+        "crowd": "收藏者",
+        "diff": "★★★",
+        "imgPrompt": "red sandalwood bracelet water wave grain, glassy luster, dark purple"
+      },
+      {
+        "name": "瘿子 · 瘤疤纹",
+        "desc": "瘿子料罕见，瘤疤纹如繁花绽放，纹理独特，收藏级佳品。",
+        "spec": "18mm × 13颗",
+        "grade": "收藏级",
+        "price": "2680",
+        "badge": "珍稀",
+        "badgeClass": "",
+        "color": "紫褐",
+        "crowd": "资深藏家",
+        "diff": "★★★★",
+        "imgPrompt": "red sandalwood bracelet burl grain, tumor pattern, rare premium wood"
+      },
+      {
+        "name": "老料 · 高油密",
+        "desc": "印度老料，高油高密，入水即沉，盘玩后玻璃底尽显。",
+        "spec": "20mm × 12颗",
+        "grade": "AAAAA",
+        "price": "1280",
+        "badge": "老料",
+        "badgeClass": "",
+        "color": "深紫红",
+        "crowd": "进阶玩家",
+        "diff": "★★",
+        "imgPrompt": "red sandalwood old material bracelet, high oil density, dark purple beads"
+      },
+      {
+        "name": "玻璃底 · 包浆",
+        "desc": "久盘玻璃底之品，通体如琥珀，光泽莹润，赏心悦目。",
+        "spec": "15mm × 15颗",
+        "grade": "收藏级",
+        "price": "1880",
+        "badge": "包浆",
+        "badgeClass": "hot",
+        "color": "琥珀紫",
+        "crowd": "收藏者",
+        "diff": "★★★★",
+        "imgPrompt": "red sandalwood bracelet glass patina, amber luster, polished premium"
+      },
+      {
+        "name": "满金星 · 老料",
+        "desc": "满布金星，密如繁星，老料高密，盘玩后金光闪闪。",
+        "spec": "18mm × 13颗",
+        "grade": "收藏级",
+        "price": "3280",
+        "badge": "顶级",
+        "badgeClass": "",
+        "color": "深紫",
+        "crowd": "顶级藏家",
+        "diff": "★★★★",
+        "imgPrompt": "red sandalwood bracelet full gold star, premium old material, sparkling"
+      }
+    ]
+  },
+  "nanhong": {
+    "name": "南红玛瑙",
+    "category": "玉石类",
+    "shortDesc": "色如凝脂，温润剔透，自古为祥瑞之物，寓意吉祥圆满。",
+    "enName": "Nanhong Agate · 玉髓类 · 玛瑙",
+    "price": "1280",
+    "oldPrice": "1680",
+    "desc": "南红玛瑙色如凝脂，温润剔透，自古为祥瑞之物。其红艳而不燥，润而不腻，寓意吉祥圆满。",
+    "specs": [
+      [
+        "材　质",
+        "天然南红玛瑙"
+      ],
+      [
+        "规　格",
+        "10mm × 18 颗 / 12mm × 15 颗"
+      ],
+      [
+        "产　地",
+        "云南 · 保山 / 四川 · 凉山"
+      ],
+      [
+        "等　级",
+        "满肉柿子红"
+      ],
+      [
+        "工　艺",
+        "手工选料 · 精磨抛光"
+      ]
+    ],
+    "base": "red agate nanhong beaded bracelet glossy gemstone Chinese jewelry",
+    "origin": "<p>南红玛瑙是中国独有的红色玛瑙，主产于云南保山与四川凉山。古称“赤玉”，早在战国时期便被制成饰物，是佛教七宝之一的玛瑙上品。</p><p>顶级南红色泽如熟透的柿子，红艳温润、肉质饱满，光照下呈半透明的朱砂质感。其红润喜庆而不张扬，既显东方气韵，又寓意福寿吉祥。</p><div class=\"highlight\">“南红一抹，福寿绵长。” — 红而不燥，润而有骨。</div>",
+    "styles": [
+      {
+        "name": "保山 · 柿子红",
+        "desc": "云南保山产区，柿子红满肉，温润饱满，南红中的经典之选。",
+        "spec": "10mm × 18颗",
+        "grade": "满肉柿子红",
+        "price": "1280",
+        "badge": "热销",
+        "badgeClass": "hot",
+        "color": "柿子红",
+        "crowd": "初学者",
+        "diff": "★★",
+        "imgPrompt": "nanhong agate bracelet baoshan persimmon red, full meat, glossy gemstone"
+      },
+      {
+        "name": "凉山 · 九口料",
+        "desc": "四川凉山九口料，色泽红艳均匀，肉质饱满，性价比之选。",
+        "spec": "10mm × 18颗",
+        "grade": "AAAAA",
+        "price": "880",
+        "badge": "推荐",
+        "badgeClass": "hot",
+        "color": "朱红",
+        "crowd": "日常佩戴",
+        "diff": "★★",
+        "imgPrompt": "nanhong agate bracelet liangshan jiukou, red glossy gemstone beads"
+      },
+      {
+        "name": "联合 · 樱桃红",
+        "desc": "凉山联合料，樱桃红色泽明快，清透水润，适合女性佩戴。",
+        "spec": "8mm × 18颗",
+        "grade": "AAAA",
+        "price": "580",
+        "badge": "",
+        "badgeClass": "",
+        "color": "樱桃红",
+        "crowd": "女性玩家",
+        "diff": "★★",
+        "imgPrompt": "nanhong agate bracelet lianhe cherry red, translucent bright red beads"
+      },
+      {
+        "name": "冰飘 · 花南红",
+        "desc": "冰底飘红，如红梅映雪，意境悠远，别具一格。",
+        "spec": "10mm × 18颗",
+        "grade": "AAAA",
+        "price": "780",
+        "badge": "冰飘",
+        "badgeClass": "",
+        "color": "冰透红",
+        "crowd": "个性爱好者",
+        "diff": "★★★",
+        "imgPrompt": "nanhong agate bracelet ice floating red, red plum in snow pattern"
+      },
+      {
+        "name": "红白料 · 巧雕",
+        "desc": "红白相间料，巧雕成趣，层次分明，雕工与料子兼美。",
+        "spec": "12mm × 15颗",
+        "grade": "AAAA",
+        "price": "980",
+        "badge": "巧雕",
+        "badgeClass": "",
+        "color": "红白",
+        "crowd": "雕工爱好者",
+        "diff": "★★★",
+        "imgPrompt": "nanhong agate bracelet red white material, carved, two tone gemstone"
+      },
+      {
+        "name": "包浆 · 老南红",
+        "desc": "老南红玛瑙，包浆温润，色泽沉稳，岁月沉淀之美。",
+        "spec": "10mm × 18颗",
+        "grade": "收藏级",
+        "price": "2680",
+        "badge": "老料",
+        "badgeClass": "hot",
+        "color": "暗红",
+        "crowd": "收藏者",
+        "diff": "★★★★",
+        "imgPrompt": "nanhong agate bracelet old patina, dark red, aged gemstone, premium"
+      }
+    ]
+  },
+  "chequ": {
+    "name": "砗磲手串",
+    "category": "玉石类",
+    "shortDesc": "洁白如玉，纹理细腻，为佛教七宝之一，寓意纯净祥瑞。",
+    "enName": "Tridacna · 砗磲科 · 贝壳",
+    "price": "460",
+    "oldPrice": "620",
+    "desc": "砗磲洁白如玉，纹理细腻，为佛教七宝之一。佩戴清凉贴肤，寓意纯净祥瑞，有安神定气之效。",
+    "specs": [
+      [
+        "材　质",
+        "天然砗磲贝壳"
+      ],
+      [
+        "规　格",
+        "8mm × 108 颗 / 12mm × 18 颗"
+      ],
+      [
+        "产　地",
+        "南海 · 海南"
+      ],
+      [
+        "等　级",
+        "玉化级 · 水透"
+      ],
+      [
+        "工　艺",
+        "精磨抛光 · 手工穿结"
+      ]
+    ],
+    "base": "giant clam tridacna beaded bracelet white organic beads Buddhist",
+    "origin": "<p>砗磲是深海中最大的贝类，其壳白皙如玉，被列为佛教七宝之首。主产于南海及印度洋海域，质地温润，带有天然的丝绢光泽。</p><p>玉化砗磲经千年沉淀，质地通透如冰，可见金丝般的生长纹路。佩戴清凉贴肤，被视为镇心安神、辟邪纳福的圣物，尽显纯净高洁之美。</p><div class=\"highlight\">“砗磲如雪，心如明月。” — 深海之灵，清净无染。</div>",
+    "styles": [
+      {
+        "name": "玉化 · 水透",
+        "desc": "玉化级水透砗磲，质地如冰，通透莹润，可见金丝纹路。",
+        "spec": "8mm × 108颗",
+        "grade": "玉化级",
+        "price": "460",
+        "badge": "热销",
+        "badgeClass": "hot",
+        "color": "透白",
+        "crowd": "初学者",
+        "diff": "★★",
+        "imgPrompt": "jade like translucent tridacna bracelet, water clear white beads, Buddhist"
+      },
+      {
+        "name": "金丝 · 老砗磲",
+        "desc": "金丝纹路清晰，光下流转金光，老料温润，品相上乘。",
+        "spec": "10mm × 18颗",
+        "grade": "AAAAA",
+        "price": "680",
+        "badge": "金丝",
+        "badgeClass": "",
+        "color": "白透金",
+        "crowd": "进阶玩家",
+        "diff": "★★",
+        "imgPrompt": "golden silk tridacna bracelet, white beads with gold vein, premium shell"
+      },
+      {
+        "name": "血砗磲 · 纯料",
+        "desc": "血砗磲罕见，色如朱砂，红润喜庆，辟邪纳福之圣物。",
+        "spec": "10mm × 18颗",
+        "grade": "收藏级",
+        "price": "1680",
+        "badge": "珍稀",
+        "badgeClass": "hot",
+        "color": "朱红",
+        "crowd": "收藏者",
+        "diff": "★★★",
+        "imgPrompt": "blood tridacna bracelet, red shell beads, rare precious material"
+      },
+      {
+        "name": "白砗磲 · 精磨",
+        "desc": "天然白砗磲，精磨抛光，洁白如玉，清凉贴肤，百搭之选。",
+        "spec": "8mm × 108颗",
+        "grade": "AAAA",
+        "price": "280",
+        "badge": "",
+        "badgeClass": "",
+        "color": "雪白",
+        "crowd": "日常佩戴",
+        "diff": "★",
+        "imgPrompt": "white tridacna bracelet, polished shell beads, pure white, Buddhist"
+      },
+      {
+        "name": "老砗磲 · 包浆",
+        "desc": "老料砗磲，包浆温润，色泽微黄，岁月沉淀之美。",
+        "spec": "10mm × 18颗",
+        "grade": "AAAAA",
+        "price": "880",
+        "badge": "老料",
+        "badgeClass": "",
+        "color": "牙白",
+        "crowd": "资深玩家",
+        "diff": "★★★",
+        "imgPrompt": "aged tridacna bracelet, patina, ivory white beads, vintage shell"
+      },
+      {
+        "name": "唐风 · 雕花款",
+        "desc": "唐风雕花工艺，纹饰古朴典雅，雕工与料子兼美。",
+        "spec": "12mm × 15颗",
+        "grade": "AAAA",
+        "price": "780",
+        "badge": "雕花",
+        "badgeClass": "hot",
+        "color": "牙白",
+        "crowd": "雕工爱好者",
+        "diff": "★★★",
+        "imgPrompt": "tang style carved tridacna bracelet, vintage carved shell beads, oriental"
+      }
+    ]
+  },
+  "baijing": {
+    "name": "白水晶",
+    "category": "水晶类",
+    "enName": "Clear Quartz · 水晶类 · 二氧化硅",
+    "price": "320",
+    "oldPrice": "450",
+    "shortDesc": "明亮。",
+    "desc": "白水晶晶莹剔透，清雅纯净，被誉为“水晶之王”。光泽明亮，佩戴清朗利落，为百搭之选。",
+    "base": "clear quartz crystal beaded bracelet transparent gemstone",
+    "specs": [
+      [
+        "材　质",
+        "天然白水晶"
+      ],
+      [
+        "规　格",
+        "8mm × 18 颗 / 10mm × 15 颗"
+      ],
+      [
+        "产　地",
+        "巴西 · 中国东海"
+      ],
+      [
+        "等　级",
+        "AA 级 · 全净体"
+      ],
+      [
+        "工　艺",
+        "精磨抛光 · 无冰裂"
+      ]
+    ],
+    "origin": "<p>白水晶主要成分为二氧化硅，产自巴西、中国东海等地。在所有水晶中能量最为纯粹，故有“水晶之王”的美誉，自古为佛教七宝之一。</p><p>优质白水晶通体透明，无棉无裂，光照下折射出彩虹般的光晕。其色清澈如泉，寓意纯净与清明，佩戴可提神醒脑、净化身心。</p><div class=\"highlight\">“水晶莹澈，心如明镜。” — 清透之中，自有乾坤。</div>",
+    "styles": [
+      {
+        "badge": "热销",
+        "badgeClass": "hot",
+        "color": "全透",
+        "crowd": "初学者",
+        "desc": "全净体级别，无棉无裂，通体透明，光照下折射彩虹光晕。",
+        "diff": "★",
+        "grade": "AA全净",
+        "imgPrompt": "clear quartz bracelet flawless, transparent crystal beads, rainbow refraction",
+        "name": "全净体 · 无棉裂",
+        "price": "320",
+        "spec": "10mm × 15颗"
+      },
+      {
+        "badge": "冰裂",
+        "badgeClass": "",
+        "color": "透亮",
+        "crowd": "个性爱好者",
+        "desc": "天然冰裂纹，如山水画卷，意境悠远，别具一格。",
+        "diff": "★★",
+        "grade": "AAAA",
+        "imgPrompt": "clear quartz bracelet ice crack, natural inclusion, translucent crystal",
+        "name": "冰裂 · 幽灵体",
+        "price": "280",
+        "spec": "10mm × 15颗"
+      },
+      {
+        "badge": "招财",
+        "badgeClass": "hot",
+        "color": "金透",
+        "crowd": "招财玩家",
+        "desc": "金发晶内含金色发丝，金光闪耀，寓意招财纳福。",
+        "diff": "★★",
+        "grade": "AAAAA",
+        "imgPrompt": "rutilated quartz bracelet gold needle, golden hair inclusions, sparkling",
+        "name": "发晶 · 金发丝",
+        "price": "580",
+        "spec": "10mm × 15颗"
+      },
+      {
+        "badge": "兔毛",
+        "badgeClass": "",
+        "color": "白透",
+        "crowd": "女性玩家",
+        "desc": "白发兔毛晶，内含细密白丝，如兔毛般柔软，温润可人。",
+        "diff": "★★",
+        "grade": "AAAA",
+        "imgPrompt": "tourmalinated quartz bracelet white rabbit hair, fine white inclusions, soft",
+        "name": "兔毛 · 白发晶",
+        "price": "420",
+        "spec": "10mm × 15颗"
+      },
+      {
+        "badge": "推荐",
+        "badgeClass": "hot",
+        "color": "绿透",
+        "crowd": "招财收藏",
+        "desc": "绿幽灵内含绿色矿物，如山水景致，意境深远，招财聚气。",
+        "diff": "★★",
+        "grade": "AAAAA",
+        "imgPrompt": "green phantom quartz bracelet, landscape inclusion, green mineral in crystal",
+        "name": "幽灵 · 绿幽灵",
+        "price": "680",
+        "spec": "10mm × 15颗"
+      },
+      {
+        "badge": "",
+        "badgeClass": "",
+        "color": "全透",
+        "crowd": "日常佩戴",
+        "desc": "球面打磨工艺，圆润饱满，触感细腻，适合日常佩戴。",
+        "diff": "★",
+        "grade": "AAAA",
+        "imgPrompt": "clear quartz bracelet round bead, polished sphere, transparent crystal",
+        "name": "球面 · 打磨款",
+        "price": "260",
+        "spec": "12mm × 15颗"
+      }
+    ],
+    "thumb": "/uploads/ad022b9f7dc84fc2.jpg"
+  },
+  "zijin": {
+    "name": "紫水晶",
+    "category": "水晶类",
+    "shortDesc": "色泽高贵典雅，紫韵流转，象征智慧与宁静。",
+    "enName": "Amethyst · 水晶类 · 紫石英",
+    "price": "580",
+    "oldPrice": "780",
+    "desc": "紫水晶色泽高贵典雅，紫韵流转，象征智慧与宁静。深浅紫意交织，为优雅之士所钟爱。",
+    "specs": [
+      [
+        "材　质",
+        "天然紫水晶"
+      ],
+      [
+        "规　格",
+        "8mm × 18 颗 / 10mm × 15 颗"
+      ],
+      [
+        "产　地",
+        "巴西 · 乌拉圭"
+      ],
+      [
+        "等　级",
+        "AA 级 · 深紫微棉"
+      ],
+      [
+        "工　艺",
+        "精磨抛光 · 手工选色"
+      ]
+    ],
+    "base": "purple amethyst beaded bracelet purple crystal gemstone elegant",
+    "origin": "<p>紫水晶因含铁、锰等微量元素而呈现迷人的紫色，主产于巴西与乌拉圭。在西方被视为二月生辰石，象征诚实、善良与智慧。</p><p>顶级紫水晶色泽浓郁均匀，呈现深邃的皇家紫，光照下泛出神秘的紫红光泽。其色高雅而不浮夸，寓意宁静与智慧，佩戴可平心静气、激发灵感。</p><div class=\"highlight\">“紫气含瑞，静以致远。” — 一抹紫韵，万千风情。</div>",
+    "styles": [
+      {
+        "name": "乌拉圭 · 深紫",
+        "desc": "乌拉圭产区，深紫色浓郁均匀，皇家紫气，顶级之选。",
+        "spec": "10mm × 15颗",
+        "grade": "AA深紫",
+        "price": "580",
+        "badge": "热销",
+        "badgeClass": "hot",
+        "color": "深紫",
+        "crowd": "收藏者",
+        "diff": "★★",
+        "imgPrompt": "uruguay amethyst bracelet deep purple, royal purple crystal beads, premium"
+      },
+      {
+        "name": "巴西 · 浅紫",
+        "desc": "巴西产区，浅紫清透，色泽柔和，适合日常佩戴。",
+        "spec": "10mm × 15颗",
+        "grade": "AA浅紫",
+        "price": "320",
+        "badge": "",
+        "badgeClass": "",
+        "color": "浅紫",
+        "crowd": "日常佩戴",
+        "diff": "★",
+        "imgPrompt": "brazil amethyst bracelet light purple, translucent crystal beads, soft color"
+      },
+      {
+        "name": "紫黄晶 · 双色",
+        "desc": "紫黄双色交织，紫中带黄，寓意智慧与财富并存。",
+        "spec": "10mm × 15颗",
+        "grade": "AAAAA",
+        "price": "780",
+        "badge": "双色",
+        "badgeClass": "hot",
+        "color": "紫黄",
+        "crowd": "进阶玩家",
+        "diff": "★★",
+        "imgPrompt": "ametrine bracelet purple yellow bicolor, natural two tone crystal, gemstone"
+      },
+      {
+        "name": "紫发晶 · 钛丝",
+        "desc": "紫发晶内含钛丝发状物，紫韵与金光交织，神秘华丽。",
+        "spec": "10mm × 15颗",
+        "grade": "AAAAA",
+        "price": "980",
+        "badge": "稀有",
+        "badgeClass": "",
+        "color": "紫金",
+        "crowd": "资深玩家",
+        "diff": "★★★",
+        "imgPrompt": "rutilated amethyst bracelet purple with titanium inclusions, golden hair in purple crystal"
+      },
+      {
+        "name": "星光 · 猫眼紫",
+        "desc": "星光效应，光下呈四射星芒，猫眼灵动，收藏级佳品。",
+        "spec": "12mm × 15颗",
+        "grade": "收藏级",
+        "price": "1280",
+        "badge": "珍品",
+        "badgeClass": "hot",
+        "color": "深紫",
+        "crowd": "收藏者",
+        "diff": "★★★",
+        "imgPrompt": "star amethyst bracelet cat eye effect, four ray star, purple crystal gemstone"
+      },
+      {
+        "name": "球面 · 车磨款",
+        "desc": "球面车磨工艺，圆润饱满，紫韵流转，触感细腻温润。",
+        "spec": "12mm × 15颗",
+        "grade": "AAAA",
+        "price": "380",
+        "badge": "",
+        "badgeClass": "",
+        "color": "中紫",
+        "crowd": "日常佩戴",
+        "diff": "★",
+        "imgPrompt": "amethyst bracelet round bead, polished sphere, purple crystal, smooth surface"
+      }
+    ]
+  },
+  "tanxiang": {
+    "name": "老山檀香",
+    "category": "木料类",
+    "shortDesc": "香味醇厚持久，色泽温润，历来为礼佛与品香之上品。",
+    "enName": "Sandalwood · 檀香科 · 檀木",
+    "price": "980",
+    "oldPrice": "1280",
+    "desc": "老山檀香香味醇厚持久，色泽温润，历来为礼佛与品香之上品。佩戴时幽香隐隐，令人心旷神怡。",
+    "specs": [
+      [
+        "材　质",
+        "天然老山檀香木"
+      ],
+      [
+        "规　格",
+        "15mm × 15 颗 / 18mm × 13 颗"
+      ],
+      [
+        "产　地",
+        "印度 · 迈索尔"
+      ],
+      [
+        "等　级",
+        "老料 · 拉丝级"
+      ],
+      [
+        "工　艺",
+        "原木车制 · 顺纹"
+      ]
+    ],
+    "base": "sandalwood beaded bracelet light brown wood Buddhist mala natural",
+    "origin": "<p>老山檀香产自印度迈索尔地区，需数十年方能成材，是世界上最珍贵的香木之一。其木质含丰富的檀香油，香味醇和持久。</p><p>上品老山檀色黄棕温润，表面拉丝清晰，香气清幽甘甜，历久弥新。佩戴时体温使香气缓缓散发，既有安神定志之效，又尽显儒雅从容的气质。</p><div class=\"highlight\">“檀香一缕，心安千里。” — 香木相随，岁月静好。</div>",
+    "styles": [
+      {
+        "name": "老料 · 沉水级",
+        "desc": "印度老料沉水级，油密度极高，香气醇厚悠长，顶级之选。",
+        "spec": "15mm × 15颗",
+        "grade": "沉水级",
+        "price": "980",
+        "badge": "热销",
+        "badgeClass": "hot",
+        "color": "黄棕",
+        "crowd": "品香收藏",
+        "diff": "★★",
+        "imgPrompt": "sandalwood bracelet old material sinking grade, dark brown beads, premium Indian"
+      },
+      {
+        "name": "新料 · 迈索尔",
+        "desc": "迈索尔新料，色泽浅黄，香气清新，性价比之选。",
+        "spec": "15mm × 15颗",
+        "grade": "AAAA",
+        "price": "480",
+        "badge": "",
+        "badgeClass": "",
+        "color": "浅黄",
+        "crowd": "入门佩戴",
+        "diff": "★",
+        "imgPrompt": "mysore sandalwood bracelet new material, light yellow beads, fresh fragrance"
+      },
+      {
+        "name": "拉丝 · 老山料",
+        "desc": "拉丝纹路清晰，老山料高油，香气甘甜，盘玩后光泽莹润。",
+        "spec": "18mm × 13颗",
+        "grade": "AAAAA",
+        "price": "880",
+        "badge": "推荐",
+        "badgeClass": "hot",
+        "color": "棕黄",
+        "crowd": "进阶玩家",
+        "diff": "★★",
+        "imgPrompt": "sandalwood bracelet wire drawing grain, old mountain material, brown beads"
+      },
+      {
+        "name": "黑肉 · 老料檀",
+        "desc": "黑肉老料，色泽深棕近黑，油密最高，香气最醇。",
+        "spec": "18mm × 13颗",
+        "grade": "收藏级",
+        "price": "1680",
+        "badge": "顶级",
+        "badgeClass": "",
+        "color": "深黑棕",
+        "crowd": "资深藏家",
+        "diff": "★★★",
+        "imgPrompt": "sandalwood bracelet black meat old material, dark brown near black beads, premium"
+      },
+      {
+        "name": "黄花 · 老山檀",
+        "desc": "黄花老山檀，色泽金黄温润，香气甜美，品相典雅。",
+        "spec": "15mm × 15颗",
+        "grade": "AAAAA",
+        "price": "780",
+        "badge": "黄花",
+        "badgeClass": "",
+        "color": "金黄",
+        "crowd": "日常佩戴",
+        "diff": "★★",
+        "imgPrompt": "yellow flower sandalwood bracelet, golden brown beads, elegant Indian sandalwood"
+      },
+      {
+        "name": "包浆 · 老料盘玩",
+        "desc": "老料久盘包浆，色泽沉稳油润，香气内敛悠长，岁月之美。",
+        "spec": "15mm × 15颗",
+        "grade": "收藏级",
+        "price": "1280",
+        "badge": "包浆",
+        "badgeClass": "hot",
+        "color": "深棕",
+        "crowd": "收藏者",
+        "diff": "★★★★",
+        "imgPrompt": "sandalwood bracelet patina old material, dark oily brown beads, aged premium"
+      }
+    ]
+  }
+}
